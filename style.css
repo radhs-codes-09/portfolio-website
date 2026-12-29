@@ -182,14 +182,14 @@ header{
     flex: 1;
 }
 .hero-greeting{
-    color: #a5b4fc;
+    color: #818cf8;
     font-size: 18px;
     font-weight: 800;
     line-height: 1.2;
     margin-bottom: 15px;
 }
 .hero-content h1{
-    color: #818cf8;
+    color: #ffffff;
     font-size: 55px;
     font-weight: 800 ;
     line-height: 1.2;
